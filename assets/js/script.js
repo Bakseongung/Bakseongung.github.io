@@ -186,6 +186,14 @@
     setTimeout(warm, 50);
   });
 
+  /* ---------- 유튜브 슬라이드: 확대 대신 새 탭으로 ---------- */
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a.yt-link');
+    if (!a) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    window.open(a.href, '_blank', 'noopener');
+  }, true);
+
   /* ---------- 이미지 확대 보기 ---------- */
   const lb = $('#lightbox');
   if (lb) {
@@ -194,7 +202,7 @@
     const render = () => {
       const im = group[idx];
       stage.classList.remove('zoom');
-      lbImg.src = im.closest('a') ? im.closest('a').href : im.src;
+      lbImg.src = im.closest('a') && !im.closest('a.yt-link') ? im.closest('a').href : (im.dataset.src || im.src);
       lbImg.alt = im.alt;
       const fc = im.closest('figure') && $('figcaption', im.closest('figure'));
       lbCap.textContent = (fc ? fc.textContent.replace('클릭하면 확대됩니다.', '').trim() : im.alt) + (group.length > 1 ? '  (' + (idx + 1) + ' / ' + group.length + ')' : '');
@@ -202,7 +210,7 @@
     };
     const open = im => {
       const c = im.closest('.carousel');
-      group = c ? $$('.slide img', c) : [im];
+      group = c ? $$('.slide img', c).filter(x => !x.closest('a.yt-link')) : [im];
       idx = group.indexOf(im);
       render();
       lb.hidden = false;
@@ -217,7 +225,7 @@
     };
     document.addEventListener('click', e => {
       const im = e.target.closest('.page figure img');
-      if (!im) return;
+      if (!im || im.closest('a.yt-link')) return;
       e.preventDefault();
       open(im);
     });
