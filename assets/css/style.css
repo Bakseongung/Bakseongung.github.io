@@ -360,7 +360,7 @@ ul.work strong { margin-bottom: 2px; }
 /* v83 최우수 배지 */
 .li-thumb-link, .home-card { position: relative; }
 .thumb-badge { position: absolute; top: -6px; left: -6px; z-index: 2; width: 104px; height: auto; pointer-events: none; border: 0 !important; background: none !important; }
-.home-card .thumb-badge { top: 8px; left: 8px; width: 120px; }
+.home-card .thumb-badge { top: 0 !important; left: 0 !important; width: 96px; }
 .kind.best, .stack-tag.best { background: linear-gradient(#F7D774, #E2B23C); color: #3B2A06; border-color: #C8941F; font-weight: 700; }
 .proj-sub { display: block; font-size: 1rem; font-weight: 500; color: var(--note); letter-spacing: 0; margin-top: 4px; }
 .thumb-badge { width: 78px; } .home-card .thumb-badge { width: 96px; }
@@ -410,3 +410,4 @@ html.demo-lock { overflow: hidden; }
   .demo-list { border-left: 0; border-top: 1px solid var(--d-line); overflow: visible; }
 }
 .kind.grand, .stack-tag.grand { background: linear-gradient(#FF6B6E, #E5484D); color: #fff; border-color: #B4232A; font-weight: 700; }
+.home-card .thumb-badge { top: 0; left: 0; border-radius: 8px 0 0 0; }
