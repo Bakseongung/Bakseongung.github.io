@@ -13,7 +13,7 @@ try { const t = localStorage.getItem('theme');
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
-<link rel="stylesheet" href="assets/css/style.css?v=48">
+<link rel="stylesheet" href="assets/css/style.css?v=49">
 <script>
 /* PC에서 1440px 기준 화면을 창 너비에 맞춰 통째로 확대·축소 */
 (function () {
@@ -849,7 +849,7 @@ try { const t = localStorage.getItem('theme');
     </header>
     <div class="demo-body">
       <div class="demo-main">
-        <div class="demo-player"><iframe id="demo-frame" title="데모 영상" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+        <div class="demo-player"><a class="demo-poster" id="demo-poster" href="#" target="_blank" rel="noopener" hidden><img src="" alt=""><span class="demo-play" aria-hidden="true">▶</span><span class="demo-tip">탭하면 구글 드라이브에서 재생돼요</span></a><iframe id="demo-frame" title="데모 영상" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
         <div class="demo-info">
           <span class="demo-live">DEMO</span>
           <div><h3 id="demo-title"></h3><p id="demo-desc"></p></div>
@@ -869,6 +869,6 @@ window.ECLIPSE_DEMOS = [
   { id: "1e5C05to_KT4byaqrrOlyhKDSd8mhRaLy", t: "운영 관측과 비용 분석", who: "정현진 · 관측 · FinOps", d: "7일 가용성, 확장·전환 관측, AI 추론 병목, 클라우드 비용과 절감 여지", img: "assets/img/ecl/v20.jpg" }
 ];
 </script>
-<script src="assets/js/demo.js?v=2" defer></script>
+<script src="assets/js/demo.js?v=3" defer></script>
 </body>
 </html>

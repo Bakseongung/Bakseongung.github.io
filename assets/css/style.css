@@ -413,3 +413,8 @@ html.demo-lock { overflow: hidden; }
 .home-card .thumb-badge { top: 0; left: 0; border-radius: 8px 0 0 0; }
 .demo-x:focus:not(:focus-visible) { outline: none; box-shadow: none; }
 .demo-x:focus-visible { outline: 2px solid var(--d-hi); outline-offset: 2px; }
+.demo-poster { position: absolute; inset: 0; display: block; }
+.demo-poster[hidden], .demo-player iframe[hidden] { display: none; }
+.demo-poster img { width: 100%; height: 100%; object-fit: cover; opacity: .75; }
+.demo-play { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(0,0,0,.6); color: #fff; display: grid; place-items: center; font-size: 1.5rem; padding-left: 4px; box-sizing: border-box; }
+.demo-tip { position: absolute; left: 0; right: 0; bottom: 10px; text-align: center; color: #fff; font-size: .78rem; font-weight: 600; text-shadow: 0 1px 3px rgba(0,0,0,.7); }
