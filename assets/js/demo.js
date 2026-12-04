@@ -15,8 +15,8 @@
     title.textContent = v.t; desc.textContent = v.who + ' — ' + v.d;
     list.querySelectorAll('.demo-item').forEach((b, k) => b.classList.toggle('on', k === i));
   }
-  function open() { lastFocus = document.activeElement; box.hidden = false; document.documentElement.classList.add('demo-lock'); play(cur < 0 ? 0 : cur); box.querySelector('.demo-x').focus(); }
-  function close() { box.hidden = true; document.documentElement.classList.remove('demo-lock'); frame.src = 'about:blank'; cur = -1; lastFocus && lastFocus.focus(); }
+  function open() { lastFocus = document.activeElement; box.hidden = false; document.documentElement.classList.add('demo-lock'); window.__fit && window.__fit(); play(cur < 0 ? 0 : cur); box.querySelector('.demo-x').focus({ preventScroll: true }); }
+  function close() { box.hidden = true; document.documentElement.classList.remove('demo-lock'); window.__fit && window.__fit(); frame.src = 'about:blank'; cur = -1; lastFocus && lastFocus.focus(); }
   list.addEventListener('click', e => { const b = e.target.closest('.demo-item'); if (b) play(+b.dataset.i); });
   box.addEventListener('click', e => { if (e.target.closest('[data-close]')) close(); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) close(); });

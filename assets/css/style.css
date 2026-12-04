@@ -411,3 +411,5 @@ html.demo-lock { overflow: hidden; }
 }
 .kind.grand, .stack-tag.grand { background: linear-gradient(#FF6B6E, #E5484D); color: #fff; border-color: #B4232A; font-weight: 700; }
 .home-card .thumb-badge { top: 0; left: 0; border-radius: 8px 0 0 0; }
+.demo-x:focus:not(:focus-visible) { outline: none; box-shadow: none; }
+.demo-x:focus-visible { outline: 2px solid var(--d-hi); outline-offset: 2px; }
