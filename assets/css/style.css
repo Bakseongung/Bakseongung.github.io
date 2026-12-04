@@ -409,3 +409,4 @@ html.demo-lock { overflow: hidden; }
   .demo-main { overflow: visible; }
   .demo-list { border-left: 0; border-top: 1px solid var(--d-line); overflow: visible; }
 }
+.kind.grand, .stack-tag.grand { background: linear-gradient(#FF6B6E, #E5484D); color: #fff; border-color: #B4232A; font-weight: 700; }
