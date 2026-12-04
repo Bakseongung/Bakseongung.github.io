@@ -13,7 +13,7 @@ try { const t = localStorage.getItem('theme');
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
-<link rel="stylesheet" href="assets/css/style.css?v=43">
+<link rel="stylesheet" href="assets/css/style.css?v=44">
 <script>
 /* PC에서 1440px 기준 화면을 창 너비에 맞춰 통째로 확대·축소 */
 (function () {
@@ -70,7 +70,7 @@ try { const t = localStorage.getItem('theme');
         <li class="has-children open">
           <div class="node"><button class="toggle" type="button" aria-label="대회 펼치기/접기" aria-expanded="true"></button><a href="#/personal" data-route="personal"><span class="label">대회</span></a></div>
           <ul>
-            <li><div class="node"><span class="spacer"></span><a href="#/projects/partnerhub" data-route="projects/partnerhub"><span class="tags"><span class="kind team">팀</span><span class="kind grand">대상</span><span class="period">26.08</span></span><span class="label">Partnerhub Cloud · 해커톤 대상</span></a></div></li>
+            <li><div class="node"><span class="spacer"></span><a href="#/projects/partnerhub" data-route="projects/partnerhub"><span class="tags"><span class="kind team">팀</span><span class="kind best">대상</span><span class="period">26.08</span></span><span class="label">Partnerhub Cloud</span></a></div></li>
           </ul>
         </li>
         <li class="has-children open">
@@ -116,7 +116,7 @@ try { const t = localStorage.getItem('theme');
       <img class="hc-thumb" src="assets/img/thumb/partnerhub.jpg" alt="" width="640" height="360" loading="lazy" decoding="async">
       <span class="hc-num">03</span>
       <strong class="hc-title">대회</strong>
-      <span class="hc-desc">KT Cloud TECH UP 해커톤 2026 대상 · Partnerhub Cloud</span>
+      <span class="hc-desc">KT Cloud TECH UP 해커톤 2026 · Partnerhub Cloud</span>
       <span class="hc-go">1개 문서 →</span>
     </a>
     <a class="home-card" href="#/toys">
@@ -137,7 +137,7 @@ try { const t = localStorage.getItem('theme');
   </ul>
   <h2><span class="sec-num">03</span>대회</h2>
   <ul class="plain">
-    <li class="has-thumb"><a class="li-thumb-link" href="#/projects/partnerhub" tabindex="-1" aria-hidden="true"><img class="thumb-badge" src="assets/img/badge_grand.svg" alt="대상" width="100" height="44"><img class="li-thumb" src="assets/img/thumb/partnerhub.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag grand">대상</span><span class="stack-tag">GCP</span><span class="stack-tag">GKE</span><span class="stack-tag">Terraform</span><span class="stack-tag">GitHub Actions</span><span class="stack-tag">YOLOv8</span></span><a href="#/projects/partnerhub"><strong>Partnerhub Cloud: AI 기반 SMT 공정 품질 관리 플랫폼</strong></a><br><span class="meta">2026.08.19 ~ 2026.08.21 · Team Eclipse · SMT AI & QA · KT Cloud TECH UP 해커톤 2026 대상</span></div></li>
+    <li class="has-thumb"><a class="li-thumb-link" href="#/projects/partnerhub" tabindex="-1" aria-hidden="true"><img class="thumb-badge" src="assets/img/badge_grand.svg" alt="대상" width="100" height="44"><img class="li-thumb" src="assets/img/thumb/partnerhub.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag best">대상</span><span class="stack-tag">GCP</span><span class="stack-tag">GKE</span><span class="stack-tag">Terraform</span><span class="stack-tag">GitHub Actions</span><span class="stack-tag">YOLOv8</span></span><a href="#/projects/partnerhub"><strong>Partnerhub Cloud: AI 기반 SMT 공정 품질 관리 플랫폼</strong></a><br><span class="meta">2026.08.19 ~ 2026.08.21 · Team Eclipse · SMT AI & QA</span></div></li>
   
   </ul>
   <h2><span class="sec-num">04</span>기타 프로젝트</h2>
@@ -176,7 +176,7 @@ try { const t = localStorage.getItem('theme');
     <p class="car-count" aria-live="polite"></p>
   </div>
   <p>공부와 프로젝트를 모두 GitHub에 남기는 사람입니다.<br>Python·SQL 문제 풀이와 KT Cloud 인프라 프로젝트 코드를 꾸준히 커밋해 2년 연속 연 1,000회 이상 기록했고,<br>팀 프로젝트에서는 기능별 브랜치와 PR로 코드를 주고받고 리뷰를 거쳐 main에 병합했으며,<br>작업은 Jira로 나누고 문서는 Confluence에 남기고 배포·장애 알림은 Slack으로 받고<br>회의는 Discord 음성 채널에서 진행했습니다.</p>
-  <p>현재 Kubernetes 공식 문서(kubernetes/website)의 한국어 현행화에 기여하고 있습니다.<br>작업 전에는 영문 원문과 관련 이슈·PR·리뷰 코멘트를 먼저 읽고<br>번역 도구로 맥락을 교차 확인해 무엇을 왜 바꿔야 하는지 정확히 파악합니다.<br>리뷰어와는 변경 근거를 짧고 명확한 텍스트로 남기고,<br>SIG Docs 한국어 현지화 팀 미팅에 참여해 진행 중인 작업과 용어 결정을 함께 맞춰 갑니다.</p>
+  <p>현재 Kubernetes 공식 문서(kubernetes/website)의 한국어 L10n에 기여하고 있습니다.<br>SIG Docs 한국어 L10n 팀 미팅에 참여해 릴리스 일정(Docs Freeze)에 맞춘 작업 우선순위,<br>멤버십과 오픈 PR 현황을 함께 점검하고 있습니다.<br>지금은 한국어 L10n 팀이 자체적으로 진행하는 개선 PoC를 따라,<br>언어별 AI 작업 지침인 <code>/ko/AGENTS.md</code>를 실제 문서 업데이트에 적용해 보며 테스트하고 있습니다.<br>AI는 Kubernetes의 AI 활용 가이드에 맞춰 초안과 교차 확인에만 쓰고,<br>PR에는 사용 사실을 밝히며,<br>모든 변경은 직접 검증해 리뷰어의 질문에 스스로 답할 수 있는 상태로만 올립니다.<br>AI가 번역을 대신할 수 있게 될수록,<br>원문이 왜 바뀌었는지 이해하고 책임지는 기여자가 L10n의 품질을 결정한다는 것을 배우고 있습니다.</p>
 
   <h2>스킬</h2>
   <div class="skillmap">
@@ -236,7 +236,7 @@ try { const t = localStorage.getItem('theme');
   </ul>
   <h2>대회</h2>
   <ul class="plain">
-    <li class="has-thumb"><a class="li-thumb-link" href="#/projects/partnerhub" tabindex="-1" aria-hidden="true"><img class="thumb-badge" src="assets/img/badge_grand.svg" alt="대상" width="100" height="44"><img class="li-thumb" src="assets/img/thumb/partnerhub.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag grand">대상</span><span class="stack-tag">GCP</span><span class="stack-tag">GKE</span><span class="stack-tag">Terraform</span><span class="stack-tag">GitHub Actions</span><span class="stack-tag">YOLOv8</span></span><a href="#/projects/partnerhub"><strong>Partnerhub Cloud: AI 기반 SMT 공정 품질 관리 플랫폼</strong></a><br><span class="meta">2026.08.19 ~ 2026.08.21 · Team Eclipse · SMT AI & QA · KT Cloud TECH UP 해커톤 2026 대상</span></div></li>
+    <li class="has-thumb"><a class="li-thumb-link" href="#/projects/partnerhub" tabindex="-1" aria-hidden="true"><img class="thumb-badge" src="assets/img/badge_grand.svg" alt="대상" width="100" height="44"><img class="li-thumb" src="assets/img/thumb/partnerhub.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag best">대상</span><span class="stack-tag">GCP</span><span class="stack-tag">GKE</span><span class="stack-tag">Terraform</span><span class="stack-tag">GitHub Actions</span><span class="stack-tag">YOLOv8</span></span><a href="#/projects/partnerhub"><strong>Partnerhub Cloud: AI 기반 SMT 공정 품질 관리 플랫폼</strong></a><br><span class="meta">2026.08.19 ~ 2026.08.21 · Team Eclipse · SMT AI & QA</span></div></li>
   </ul>
   <h2>기타 프로젝트</h2>
   <ul class="plain">
@@ -603,7 +603,7 @@ try { const t = localStorage.getItem('theme');
 <section class="page" data-route="personal" data-title="대회">
   <h1>대회</h1>
   <ul class="plain">
-    <li class="has-thumb"><a class="li-thumb-link" href="#/projects/partnerhub" tabindex="-1" aria-hidden="true"><img class="thumb-badge" src="assets/img/badge_grand.svg" alt="대상" width="100" height="44"><img class="li-thumb" src="assets/img/thumb/partnerhub.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag grand">대상</span><span class="stack-tag">GCP</span><span class="stack-tag">GKE</span><span class="stack-tag">Terraform</span><span class="stack-tag">GitHub Actions</span><span class="stack-tag">YOLOv8</span></span><a href="#/projects/partnerhub"><strong>Partnerhub Cloud: AI 기반 SMT 공정 품질 관리 플랫폼</strong></a><br><span class="meta">2026.08.19 ~ 2026.08.21 · Team Eclipse · SMT AI & QA · KT Cloud TECH UP 해커톤 2026 대상</span></div></li>
+    <li class="has-thumb"><a class="li-thumb-link" href="#/projects/partnerhub" tabindex="-1" aria-hidden="true"><img class="thumb-badge" src="assets/img/badge_grand.svg" alt="대상" width="100" height="44"><img class="li-thumb" src="assets/img/thumb/partnerhub.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag best">대상</span><span class="stack-tag">GCP</span><span class="stack-tag">GKE</span><span class="stack-tag">Terraform</span><span class="stack-tag">GitHub Actions</span><span class="stack-tag">YOLOv8</span></span><a href="#/projects/partnerhub"><strong>Partnerhub Cloud: AI 기반 SMT 공정 품질 관리 플랫폼</strong></a><br><span class="meta">2026.08.19 ~ 2026.08.21 · Team Eclipse · SMT AI & QA</span></div></li>
   </ul>
 </section>
 
