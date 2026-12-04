@@ -52,6 +52,8 @@
 
   function show(route) {
     pages.forEach(p => p.classList.toggle('active', p.dataset.route === route));
+    /* 보는 페이지의 이미지만 그때 받기 (슬라이드는 캐러셀이 앞뒤만 받음) */
+    pages.forEach(p => { if (p.classList.contains('active')) p.querySelectorAll('img[data-src]').forEach(im => { if (!im.closest('.slide')) { im.src = im.dataset.src; im.removeAttribute('data-src'); } }); });
     let active = null;
     links.forEach(a => {
       const on = a.dataset.route === route;
@@ -151,7 +153,17 @@
       cur = (n + slides.length) % slides.length;
       slides.forEach((s, i) => s.classList.toggle('on', i === cur));
       cnt.textContent = (cur + 1) + ' / ' + slides.length;
+      warm();
     };
+    /* 보고 있는 페이지일 때만 현재·앞뒤 슬라이드를 미리 받음 (첫 접속에 전부 받지 않게) */
+    const warm = () => {
+      if (!page || !page.classList.contains('active')) return;
+      [cur, cur + 1, cur - 1].forEach(k => {
+        const im = $('img', slides[(k + slides.length) % slides.length]);
+        if (im && im.dataset.src) { im.src = im.dataset.src; im.removeAttribute('data-src'); }
+      });
+    };
+    addEventListener('hashchange', () => setTimeout(warm, 50));
     $('.prev', car).addEventListener('click', () => go(cur - 1));
     $('.next', car).addEventListener('click', () => go(cur + 1));
     document.addEventListener('keydown', e => {
@@ -171,7 +183,7 @@
       x0 = null;
     });
     go(0);
-    slides.forEach(s => { const im = $('img', s); if (im) { const p = new Image(); p.src = im.src; } });
+    setTimeout(warm, 50);
   });
 
   /* ---------- 이미지 확대 보기 ---------- */
