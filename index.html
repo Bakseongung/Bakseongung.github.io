@@ -13,7 +13,7 @@ try { const t = localStorage.getItem('theme');
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
-<link rel="stylesheet" href="assets/css/style.css?v=39">
+<link rel="stylesheet" href="assets/css/style.css?v=41">
 <script>
 /* PC에서 1440px 기준 화면을 창 너비에 맞춰 통째로 확대·축소 */
 (function () {
@@ -56,7 +56,7 @@ try { const t = localStorage.getItem('theme');
           <div class="node"><button class="toggle" type="button" aria-label="주요 프로젝트 펼치기/접기" aria-expanded="true"></button><a href="#/projects" data-route="projects"><span class="label">주요 프로젝트</span></a></div>
           <ul>
             <li class="has-children">
-              <div class="node"><button class="toggle" type="button" aria-label="스마트팩토리 Eclipse 펼치기/접기" aria-expanded="false"></button><a href="#/projects/dr-a2" data-route="projects/dr-a2"><span class="tags"><span class="kind team">팀</span><span class="period">26.08 ~ 26.12</span></span><span class="label">스마트팩토리 Eclipse</span></a></div>
+              <div class="node"><button class="toggle" type="button" aria-label="제조·식품 기업을 위한 상태관리형 ERP · SaaS 펼치기/접기" aria-expanded="false"></button><a href="#/projects/dr-a2" data-route="projects/dr-a2"><span class="tags"><span class="kind team">팀</span><span class="kind best">최우수</span><span class="period">26.08 ~ 26.12</span></span><span class="label">제조·식품 기업을 위한 상태관리형 ERP · SaaS</span></a></div>
               <ul>
                 <li><div class="node"><span class="spacer"></span><a href="#/projects/dr-a2/db" data-route="projects/dr-a2/db"><span class="label">DB 설계</span></a></div></li>
                 <li><div class="node"><span class="spacer"></span><a href="#/projects/dr-a2/tags" data-route="projects/dr-a2/tags"><span class="label">태그 표준</span></a></div></li>
@@ -104,10 +104,11 @@ try { const t = localStorage.getItem('theme');
       <span class="hc-go">바로가기 →</span>
     </a>
     <a class="home-card" href="#/projects">
+      <img class="thumb-badge" src="assets/img/badge_best.svg" alt="최우수" width="100" height="44">
       <img class="hc-thumb" src="assets/img/thumb/eclipse.jpg" alt="" width="640" height="360" loading="lazy" decoding="async">
       <span class="hc-num">02</span>
       <strong class="hc-title">주요 프로젝트</strong>
-      <span class="hc-desc">스마트팩토리 Eclipse · 쑥쑥찰칵 · EagleFlow</span>
+      <span class="hc-desc">상태관리형 ERP · SaaS (Eclipse) · 쑥쑥찰칵 · EagleFlow</span>
       <span class="hc-go">3개 문서 →</span>
     </a>
     <a class="home-card" href="#/personal">
@@ -128,7 +129,7 @@ try { const t = localStorage.getItem('theme');
 
   <h2><span class="sec-num">02</span>주요 프로젝트</h2>
   <ul class="plain">
-    <li class="has-thumb"><a class="li-thumb-link" href="#/projects/dr-a2" tabindex="-1" aria-hidden="true"><img class="li-thumb" src="assets/img/thumb/eclipse.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag">AWS</span><span class="stack-tag">Terraform</span><span class="stack-tag">Kubernetes(EKS)</span><span class="stack-tag">ArgoCD</span><span class="stack-tag">PostgreSQL</span></span><a href="#/projects/dr-a2"><strong>스마트팩토리 Eclipse</strong></a><br><span class="meta">2026.08.24 ~ 2026.12.03 · Team Eclipse · 부팀장 겸 IaC/프로비저닝, Full-stack, AI</span></div></li>
+    <li class="has-thumb"><a class="li-thumb-link" href="#/projects/dr-a2" tabindex="-1" aria-hidden="true"><img class="thumb-badge" src="assets/img/badge_best.svg" alt="최우수" width="100" height="44"><img class="li-thumb" src="assets/img/thumb/eclipse.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag best">최우수</span><span class="stack-tag">AWS</span><span class="stack-tag">Terraform</span><span class="stack-tag">Kubernetes(EKS)</span><span class="stack-tag">ArgoCD</span><span class="stack-tag">PostgreSQL</span></span><a href="#/projects/dr-a2"><strong>제조·식품 기업을 위한 상태관리형 ERP · SaaS</strong></a><br><span class="meta">2026.08.24 ~ 2026.12.03 · Team Eclipse · 부팀장 겸 IaC/프로비저닝, Full-stack, AI</span></div></li>
     <li class="has-thumb"><a class="li-thumb-link" href="#/personal/idc-insight" tabindex="-1" aria-hidden="true"><img class="li-thumb" src="assets/img/thumb/eagleflow.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag">Ansible</span><span class="stack-tag">Grafana</span><span class="stack-tag">InfluxDB</span><span class="stack-tag">MQTT</span><span class="stack-tag">Next.js</span></span><a href="#/personal/idc-insight"><strong>EagleFlow</strong></a><br><span class="meta">2026.10.28 ~ 2026.11.25 · Single · 설계·구축·운영 전 과정 · IDC 관제·자동 복구</span></div></li>
     <li class="has-thumb"><a class="li-thumb-link" href="#/projects/ssukssuk" tabindex="-1" aria-hidden="true"><img class="li-thumb" src="assets/img/thumb/ssukssuk.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag">Kubernetes</span><span class="stack-tag">Rook-Ceph</span><span class="stack-tag">GitLab CI</span><span class="stack-tag">ArgoCD</span><span class="stack-tag">Prometheus</span><span class="stack-tag">Grafana</span><span class="stack-tag">Kepler</span></span><a href="#/projects/ssukssuk"><strong>쑥쑥찰칵 성장앨범 스토리지 10PB 환경 회귀 분석 시 AWS S3 대비 12억 비용 절감 솔루션</strong></a><br><span class="meta">2026.07.15 ~ 2026.08.18 · Team Apple · 팀장 겸 IaC/프로비저닝</span></div></li>
   
@@ -162,7 +163,7 @@ try { const t = localStorage.getItem('theme');
   <h2>자기소개</h2>
   <p>AI를 활용한 트래픽 분석과 리소스 모니터링으로<br>쓰이지 않는 유휴 자원과 과하게 할당된 리소스의 운영 비용을 줄이고,<br>IaC 기반의 인프라 자동화를 구축하는 데 깊은 관심이 있습니다.</p>
   <p>학부 연구생 시절 Docker 기반 문제 해결 사이트의 QA 및 테스터를 약 10개월간 수행하며<br>안정적인 서비스 운영의 중요성을 체감했습니다.<br>교외 연합동아리(UMC)에서의 Spring Boot 백엔드 개발과 교내 동아리(AIMOB)의 자율주행 프로젝트 경험은<br>요청이 API 서버와 DB를 거쳐 처리되는 흐름과 센서 데이터가 로봇 제어로 이어지는 구조를 직접 다뤄 보며<br>애플리케이션과 시스템 아키텍처를 이해하는 밑거름이 되었습니다.</p>
-  <p>KT CLOUD TECH UP 클라우드 인프라 교육에서는<br>프로젝트마다 팀장과 부팀장을 맡아 매일 스탠드업으로 진행 상황과 막힌 지점을 공유하고,<br>회의에서 정한 내용은 Confluence에 결정 근거와 함께 남겨<br>팀원 누구나 같은 맥락에서 일할 수 있게 했습니다.</p>
+  <p>KT Cloud TECH UP 클라우드 인프라 교육에서는<br>프로젝트마다 팀장과 부팀장을 맡아 매일 스탠드업으로 진행 상황과 막힌 지점을 공유하고,<br>회의에서 정한 내용은 Confluence에 결정 근거와 함께 남겨<br>팀원 누구나 같은 맥락에서 일할 수 있게 했습니다.</p>
   <p>팀장 부재 기간에는 부팀장으로서 팀원들의 작업 브리핑을 받아 정리하고<br>팀 전체 브리핑을 진행했습니다.</p>
   <div class="carousel wide grass" aria-roledescription="carousel" aria-label="GitHub 기여 그래프">
     <button class="car-btn prev" type="button" aria-label="이전 이미지">&lsaquo;</button>
@@ -201,17 +202,20 @@ try { const t = localStorage.getItem('theme');
 
   <h2>자격 · 수상</h2>
   <div class="tablewrap"><table>
-    <tr><th>2026.11</th><td><strong>AWS Certified Solutions Architect</strong><br><span class="meta">AWS</span></td></tr>
-    <tr><th>2026.08</th><td><strong>kt cloud TECH UP 해커톤 대상</strong><br><span class="meta">KT CLOUD TECH UP</span></td></tr>
+    <tr><th>2026.12</th><td><strong>AWS Certified Solutions Architect</strong><br><span class="meta">AWS · 2026.12.08</span></td></tr>
+    <tr><th>2026.12</th><td><strong>SQLD (SQL 개발자)</strong><br><span class="meta">한국데이터산업진흥원 · 2026.12.04</span></td></tr>
+    <tr><th>2026.12</th><td><strong>NVIDIA NCA-AIIO (AI Infrastructure and Operations)</strong><br><span class="meta">NVIDIA · 2026.12.02</span></td></tr>
+    <tr><th>2026.12</th><td><strong>KT Cloud TECH UP 우수 수료생 선정</strong><br><span class="meta">KT Cloud TECH UP · 전체 50명 중 2명 선발</span></td></tr>
+    <tr><th>2026.12</th><td><strong>KT Cloud TECH UP 실무통합 프로젝트 최우수</strong><br><span class="meta">KT Cloud TECH UP · Team Eclipse</span></td></tr>
+    <tr><th>2026.08</th><td><strong>KT Cloud TECH UP 해커톤 대상</strong><br><span class="meta">KT Cloud TECH UP</span></td></tr>
     <tr><th>2025.12</th><td><strong>정보처리기사</strong><br><span class="meta">한국산업인력공단 · 2025.12.19</span></td></tr>
-    <tr><th>2025.12</th><td><strong>SQLD (SQL 개발자)</strong><br><span class="meta">한국데이터산업진흥원 · 2025.12.12</span></td></tr>
     <tr><th>2024.06</th><td><strong>2024 강원지역혁신플랫폼 정밀의료사업단 의료빅데이터분석 우수상</strong><br><span class="meta">정밀의료사업단</span></td></tr>
   </table></div>
 
   <h2>교육 · 활동</h2>
   <ul class="work ts">
-    <li><strong>KT CLOUD TECH UP 클라우드 인프라 과정 <span class="meta">2026.05 – 2026.12</span></strong>
-      <span>클라우드 인프라 설계·구축과 운영 자동화를 배우고 팀 프로젝트 3건을 수행했습니다.<br>모든 프로젝트에서 팀장 또는 부팀장을 맡았습니다.</span></li>
+    <li><strong>KT Cloud TECH UP 클라우드 인프라 과정 <span class="meta">2026.05 – 2026.12</span></strong>
+      <span>클라우드 인프라 설계·구축과 운영 자동화를 배우고 팀 프로젝트 3건을 수행했습니다.<br>모든 프로젝트에서 팀장 또는 부팀장을 맡았고,<br>우수 수료생으로 선정됐습니다 (전체 50명 중 2명).</span></li>
     <li><strong>UMC 대학 연합 IT 동아리 · Spring Boot 서버 파트 <span class="meta">2025.09 – 2025.12</span></strong>
       <span>DB 설계,<br>JPA·QueryDSL,<br>REST API 설계,<br>로그인·회원가입 구현까지 백엔드 흐름을 단계별로 학습했습니다.</span>
       <p class="pdf-links item-links"><a class="pdf-btn" href="https://github.com/Bakseongung/UMC-week-mission" target="_blank" rel="noopener">GitHub 저장소</a></p></li>
@@ -225,7 +229,7 @@ try { const t = localStorage.getItem('theme');
 
   <h2>주요 프로젝트</h2>
   <ul class="plain">
-    <li class="has-thumb"><a class="li-thumb-link" href="#/projects/dr-a2" tabindex="-1" aria-hidden="true"><img class="li-thumb" src="assets/img/thumb/eclipse.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag">AWS</span><span class="stack-tag">Terraform</span><span class="stack-tag">Kubernetes(EKS)</span><span class="stack-tag">ArgoCD</span><span class="stack-tag">PostgreSQL</span></span><a href="#/projects/dr-a2"><strong>스마트팩토리 Eclipse</strong></a><br><span class="meta">2026.08.24 ~ 2026.12.03 · Team Eclipse · 부팀장 겸 IaC/프로비저닝, Full-stack, AI</span></div></li>
+    <li class="has-thumb"><a class="li-thumb-link" href="#/projects/dr-a2" tabindex="-1" aria-hidden="true"><img class="thumb-badge" src="assets/img/badge_best.svg" alt="최우수" width="100" height="44"><img class="li-thumb" src="assets/img/thumb/eclipse.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag best">최우수</span><span class="stack-tag">AWS</span><span class="stack-tag">Terraform</span><span class="stack-tag">Kubernetes(EKS)</span><span class="stack-tag">ArgoCD</span><span class="stack-tag">PostgreSQL</span></span><a href="#/projects/dr-a2"><strong>제조·식품 기업을 위한 상태관리형 ERP · SaaS</strong></a><br><span class="meta">2026.08.24 ~ 2026.12.03 · Team Eclipse · 부팀장 겸 IaC/프로비저닝, Full-stack, AI</span></div></li>
     <li class="has-thumb"><a class="li-thumb-link" href="#/personal/idc-insight" tabindex="-1" aria-hidden="true"><img class="li-thumb" src="assets/img/thumb/eagleflow.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag">Ansible</span><span class="stack-tag">Grafana</span><span class="stack-tag">InfluxDB</span><span class="stack-tag">MQTT</span><span class="stack-tag">Next.js</span></span><a href="#/personal/idc-insight"><strong>EagleFlow</strong></a><br><span class="meta">2026.10.28 ~ 2026.11.25 · Single · 설계·구축·운영 전 과정 · IDC 관제·자동 복구</span></div></li>
     <li class="has-thumb"><a class="li-thumb-link" href="#/projects/ssukssuk" tabindex="-1" aria-hidden="true"><img class="li-thumb" src="assets/img/thumb/ssukssuk.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag">Kubernetes</span><span class="stack-tag">Rook-Ceph</span><span class="stack-tag">GitLab CI</span><span class="stack-tag">ArgoCD</span><span class="stack-tag">Prometheus</span><span class="stack-tag">Grafana</span><span class="stack-tag">Kepler</span></span><a href="#/projects/ssukssuk"><strong>쑥쑥찰칵 성장앨범 스토리지 10PB 환경 회귀 분석 시 AWS S3 대비 12억 비용 절감 솔루션</strong></a><br><span class="meta">2026.07.15 ~ 2026.08.18 · Team Apple · 팀장 겸 IaC/프로비저닝</span></div></li>
   </ul>
@@ -243,7 +247,7 @@ try { const t = localStorage.getItem('theme');
 <section class="page" data-route="projects" data-title="주요 프로젝트">
   <h1>주요 프로젝트</h1>
   <ul class="plain">
-    <li class="has-thumb"><a class="li-thumb-link" href="#/projects/dr-a2" tabindex="-1" aria-hidden="true"><img class="li-thumb" src="assets/img/thumb/eclipse.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag">AWS</span><span class="stack-tag">Terraform</span><span class="stack-tag">Kubernetes(EKS)</span><span class="stack-tag">ArgoCD</span><span class="stack-tag">PostgreSQL</span></span><a href="#/projects/dr-a2"><strong>스마트팩토리 Eclipse</strong></a><br><span class="meta">2026.08.24 ~ 2026.12.03 · Team Eclipse · 부팀장 겸 IaC/프로비저닝, Full-stack, AI</span></div></li>
+    <li class="has-thumb"><a class="li-thumb-link" href="#/projects/dr-a2" tabindex="-1" aria-hidden="true"><img class="thumb-badge" src="assets/img/badge_best.svg" alt="최우수" width="100" height="44"><img class="li-thumb" src="assets/img/thumb/eclipse.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag best">최우수</span><span class="stack-tag">AWS</span><span class="stack-tag">Terraform</span><span class="stack-tag">Kubernetes(EKS)</span><span class="stack-tag">ArgoCD</span><span class="stack-tag">PostgreSQL</span></span><a href="#/projects/dr-a2"><strong>제조·식품 기업을 위한 상태관리형 ERP · SaaS</strong></a><br><span class="meta">2026.08.24 ~ 2026.12.03 · Team Eclipse · 부팀장 겸 IaC/프로비저닝, Full-stack, AI</span></div></li>
     <li class="has-thumb"><a class="li-thumb-link" href="#/personal/idc-insight" tabindex="-1" aria-hidden="true"><img class="li-thumb" src="assets/img/thumb/eagleflow.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag">Ansible</span><span class="stack-tag">Grafana</span><span class="stack-tag">InfluxDB</span><span class="stack-tag">MQTT</span><span class="stack-tag">Next.js</span></span><a href="#/personal/idc-insight"><strong>EagleFlow</strong></a><br><span class="meta">2026.10.28 ~ 2026.11.25 · Single · 설계·구축·운영 전 과정 · IDC 관제·자동 복구</span></div></li>
     <li class="has-thumb"><a class="li-thumb-link" href="#/projects/ssukssuk" tabindex="-1" aria-hidden="true"><img class="li-thumb" src="assets/img/thumb/ssukssuk.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></a><div class="li-body"><span class="stack-tags"><span class="stack-tag">Kubernetes</span><span class="stack-tag">Rook-Ceph</span><span class="stack-tag">GitLab CI</span><span class="stack-tag">ArgoCD</span><span class="stack-tag">Prometheus</span><span class="stack-tag">Grafana</span><span class="stack-tag">Kepler</span></span><a href="#/projects/ssukssuk"><strong>쑥쑥찰칵 성장앨범 스토리지 10PB 환경 회귀 분석 시 AWS S3 대비 12억 비용 절감 솔루션</strong></a><br><span class="meta">2026.07.15 ~ 2026.08.18 · Team Apple · 팀장 겸 IaC/프로비저닝</span></div></li>
   </ul>
@@ -484,8 +488,8 @@ try { const t = localStorage.getItem('theme');
   </ul>
 </section>
 
-<section class="page" data-route="projects/dr-a2" data-title="스마트팩토리 Eclipse">
-  <h1 class="proj-title">스마트팩토리 Eclipse</h1>
+<section class="page" data-route="projects/dr-a2" data-title="제조·식품 기업을 위한 상태관리형 ERP · SaaS">
+  <h1 class="proj-title">제조·식품 기업을 위한 상태관리형 ERP · SaaS<br><span class="proj-sub">Team Eclipse</span></h1>
   <p class="sub proj-head">Team Eclipse 6인 / 부팀장 겸 IaC/프로비저닝, Full-stack, AI<br>기간 2026.08.24 ~ 2026.12.03</p>
   <div class="carousel" aria-roledescription="carousel" aria-label="프로젝트 이미지">
     <button class="car-btn prev" type="button" aria-label="이전 이미지">&lsaquo;</button>
@@ -512,7 +516,7 @@ try { const t = localStorage.getItem('theme');
   </div>
   <p class="pdf-links">
     <a class="pdf-btn" href="assets/files/eclipse.pdf?v=3" target="_blank" rel="noopener">PDF 상세 보기</a>
-    <a class="pdf-btn" href="assets/files/eclipse.pdf?v=3" download="스마트팩토리_Eclipse.pdf">PDF 다운로드</a>
+    <a class="pdf-btn" href="assets/files/eclipse.pdf?v=3" download="Eclipse_상태관리형_ERP_SaaS.pdf">PDF 다운로드</a>
   </p>
   <p class="skills-label">Skills</p>
   <div class="skillmap">
