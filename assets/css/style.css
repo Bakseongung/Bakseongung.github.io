@@ -504,3 +504,4 @@ html.demo-lock { overflow: hidden; }
   .fetch .mouth-card { opacity: 0; }
   .fetch .fetch-bubble { opacity: 1; }
 }
+.proj-intro { margin: 4px 0 14px; padding: 12px 14px; border-left: 3px solid var(--ink); background: var(--code-bg); border-radius: 0 8px 8px 0; line-height: 1.75; }
