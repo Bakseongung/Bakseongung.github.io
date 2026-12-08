@@ -379,7 +379,7 @@ button.pdf-btn { font: inherit; cursor: pointer; }
 .demo[hidden] { display: none; }
 html.demo-lock { overflow: hidden; }
 .demo-backdrop { position: absolute; inset: 0; background: rgba(10,12,16,.55); backdrop-filter: blur(3px); }
-.demo-win { position: relative; width: min(1240px, 94vw); max-height: 92vh; display: flex; flex-direction: column; background: var(--d-bg); color: var(--d-ink); border: 1px solid var(--d-line); border-radius: 16px; overflow: hidden; box-shadow: 0 24px 64px rgba(0,0,0,.28); }
+.demo-win { position: relative; width: min(1240px, calc(94vw / var(--z, 1))); max-height: calc(92vh / var(--z, 1)); display: flex; flex-direction: column; background: var(--d-bg); color: var(--d-ink); border: 1px solid var(--d-line); border-radius: 16px; overflow: hidden; box-shadow: 0 24px 64px rgba(0,0,0,.28); }
 .demo-top { display: flex; align-items: center; justify-content: space-between; padding: 12px 18px; border-bottom: 1px solid var(--d-line); }
 .demo-brand { font-size: .95rem; } .demo-brand b { font-weight: 800; letter-spacing: .06em; margin-right: 6px; color: var(--d-hi); }
 .demo-x { width: 34px; height: 34px; border: 1px solid var(--d-line); border-radius: 50%; background: var(--d-panel); color: var(--d-ink); cursor: pointer; font-size: .9rem; }
@@ -404,7 +404,7 @@ html.demo-lock { overflow: hidden; }
 .demo-meta small { color: var(--d-sub); font-size: .74rem; line-height: 1.35; }
 .demo-meta i { align-self: flex-start; margin-top: 3px; padding: 0 6px; border-radius: 3px; font-size: .66rem; font-weight: 700; line-height: 1.6; font-style: normal; color: var(--d-hi-ink); background: var(--d-hi); }
 @media (max-width: 820px) {
-  .demo-win { width: 100vw; height: 100dvh; max-height: none; border-radius: 0; }
+  .demo-win { width: calc(100vw / var(--z, 1)); height: calc(100dvh / var(--z, 1)); max-height: none; border-radius: 0; }
   .demo-body { grid-template-columns: 1fr; overflow-y: auto; }
   .demo-main { overflow: visible; }
   .demo-list { border-left: 0; border-top: 1px solid var(--d-line); overflow: visible; }
