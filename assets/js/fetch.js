@@ -4,12 +4,16 @@
   if (!root) return;
   const dog = root.querySelector('.fetch-dog');
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let timer = 0;
-  function reset() { clearTimeout(timer); root.classList.remove('run', 'arrived'); }
+  let timer = [];
+  function reset() { [].concat(timer).forEach(clearTimeout); root.classList.remove('run', 'arrived', 'pull', 'done'); }
   function play() {
     if (still) return;
     reset(); void root.offsetWidth; root.classList.add('run');
-    timer = setTimeout(() => root.classList.add('arrived'), 2350);
+    const small = matchMedia('(max-width: 820px)').matches;
+    const t1 = setTimeout(() => root.classList.add('arrived'), 2350);
+    const t2 = setTimeout(() => root.classList.add('pull'), small ? 3300 : 3500);
+    const t3 = setTimeout(() => root.classList.add('done'), small ? 3500 : 5500);
+    timer = [t1, t2, t3];
   }
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(es => es.forEach(e => { e.isIntersecting ? play() : reset(); }), { threshold: 0.4 }).observe(root);

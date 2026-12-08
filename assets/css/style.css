@@ -419,11 +419,12 @@ html.demo-lock { overflow: hidden; }
 .demo-play { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(0,0,0,.6); color: #fff; display: grid; place-items: center; font-size: 1.5rem; padding-left: 4px; box-sizing: border-box; }
 .demo-tip { position: absolute; left: 0; right: 0; bottom: 10px; text-align: center; color: #fff; font-size: .78rem; font-weight: 600; text-shadow: 0 1px 3px rgba(0,0,0,.7); }
 
-/* 홈: 시바견이 대표 프로젝트를 물어오는 장면 */
+/* 홈: 시바견이 대표 프로젝트를 물어와서 가운데로 끌어오는 장면 */
 .fetch { margin: 22px 0 6px; }
-.fetch-stage { position: relative; height: 214px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--code-bg); }
+.fetch-stage { --cw: min(580px, 56%); --c-final: calc(50% - var(--cw) / 2); --c-start: calc(100% - var(--cw) - 28px); --d0: calc(var(--c-start) - 170px); --d1: calc(var(--c-final) - 170px);
+  position: relative; height: 232px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--code-bg); }
 .fetch-stage::after { content: ""; position: absolute; left: 0; right: 0; bottom: 24px; border-top: 2px dashed var(--line); pointer-events: none; }
-.fetch-dog { position: absolute; left: 4%; bottom: 20px; z-index: 2; width: 216px; cursor: pointer; border-radius: 12px; }
+.fetch-dog { position: absolute; left: var(--d1); bottom: 20px; z-index: 4; width: 216px; cursor: pointer; border-radius: 12px; }
 .fetch-dog:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .dog-svg { display: block; width: 100%; height: auto; overflow: visible; }
 .dog-shadow { fill: rgba(0,0,0,.14); }
@@ -431,58 +432,75 @@ html.demo-lock { overflow: hidden; }
 .leg { transform-origin: 50% 8%; }
 .tail { transform-origin: 90% 88%; }
 .head { transform-origin: 40% 95%; }
-.fetch-bubble { position: absolute; z-index: 3; left: calc(4% + 108px); bottom: 150px; padding: 5px 11px; border-radius: 999px; background: var(--ink); color: var(--bg); font-size: .78rem; font-weight: 700; white-space: nowrap; opacity: 0; transform-origin: 20% 100%; }
+.fetch-bubble { position: absolute; z-index: 5; left: calc(var(--d1) + 70px); bottom: 168px; padding: 5px 12px; border-radius: 999px; background: var(--ink); color: var(--bg); font-size: .8rem; font-weight: 700; white-space: nowrap; opacity: 0; transform-origin: 20% 100%; }
 .fetch-bubble::after { content: ""; position: absolute; left: 16px; bottom: -5px; border: 5px solid transparent; border-top-color: var(--ink); border-bottom: 0; }
-.fetch-card { position: absolute; z-index: 3; left: calc(4% + 238px); bottom: 30px; width: min(600px, calc(96% - 258px)); display: flex; gap: 16px; align-items: center; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--ink); text-decoration: none; box-shadow: 0 6px 22px rgba(0,0,0,.10); transition: box-shadow .2s, border-color .2s; }
+.fetch-card { position: absolute; z-index: 3; left: var(--c-final); bottom: 30px; width: var(--cw); display: flex; gap: 16px; align-items: center; padding: 12px 12px 12px 22px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--ink); text-decoration: none; box-shadow: 0 6px 22px rgba(0,0,0,.10); transition: box-shadow .2s, border-color .2s; }
 .fetch-card:hover, .fetch-card:focus-visible { border-color: var(--ink); box-shadow: 0 10px 30px rgba(0,0,0,.18); }
-.fc-thumb { position: relative; flex: none; width: 190px; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: #0b1020; }
+.fc-thumb { position: relative; flex: none; width: 156px; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: #0b1020; }
 .fc-thumb img:first-child { width: 100%; height: 100%; object-fit: cover; display: block; }
 .fc-badge { position: absolute; top: 0; left: 0; width: 84px; height: auto; }
 .fc-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .fc-kicker { font: 500 .7rem/1.3 var(--mono); letter-spacing: .08em; color: var(--muted); }
-.fc-title { font-size: 1.05rem; line-height: 1.35; letter-spacing: -.02em; word-break: keep-all; }
+.fc-title { font-size: 1rem; line-height: 1.35; letter-spacing: -.02em; word-break: keep-all; }
+.fc-note { margin-top: 2px; font-size: .92rem; font-weight: 600; color: var(--ink); }
 .fc-desc { font-size: .8rem; color: var(--muted); }
 .fc-go { margin-top: 4px; font-size: .84rem; font-weight: 700; }
 .fetch-card:hover .fc-go { text-decoration: underline; }
-/* 처음 상태 (JS가 켜진 경우만): 강아지는 화면 밖, 카드는 숨김 */
+/* 처음 상태 (JS가 켜진 경우만) */
 .js .fetch:not(.run) .fetch-dog { left: -250px; }
-.js .fetch:not(.run) .fetch-card, .js .fetch:not(.arrived) .fetch-card { opacity: 0; pointer-events: none; }
-.js .fetch:not(.arrived) .mouth-card { opacity: 1; }
+.js .fetch:not(.arrived) .fetch-card { opacity: 0; pointer-events: none; }
 .fetch.arrived .mouth-card { opacity: 0; }
+/* 1) 달려오기 */
 .fetch.run .fetch-dog { animation: dog-run 2.3s cubic-bezier(.22,.7,.3,1) forwards; }
 .fetch.run:not(.arrived) .dog-svg { animation: dog-bob .18s ease-in-out infinite alternate; }
 .fetch.run:not(.arrived) .leg.near.hind, .fetch.run:not(.arrived) .leg.far.front { animation: dog-step .22s ease-in-out infinite alternate; }
 .fetch.run:not(.arrived) .leg.far.hind, .fetch.run:not(.arrived) .leg.near.front { animation: dog-step .22s ease-in-out infinite alternate-reverse; }
-.fetch.arrived .tail { animation: dog-wag .45s ease-in-out infinite alternate; }
+/* 2) 카드 내려놓기 */
+.fetch.arrived .fetch-card { left: var(--c-start); animation: card-drop .8s cubic-bezier(.3,1.2,.5,1) both; }
 .fetch.arrived .head { animation: dog-nod .7s ease-out; }
-.fetch.arrived .fetch-bubble { animation: bubble-pop .5s .45s cubic-bezier(.3,1.5,.5,1) forwards; }
-.fetch.arrived .fetch-card { animation: card-drop .8s cubic-bezier(.3,1.2,.5,1) both, card-float 3.2s 1s ease-in-out infinite; }
-@keyframes dog-run { from { left: -250px; } to { left: 4%; } }
+/* 3) 물고 왼쪽으로 끌어오기 (세 번 당김) */
+.fetch.pull .fetch-dog { animation: dog-pull 1.9s ease-in-out forwards; }
+.fetch.pull .fetch-card { animation: card-pull 1.9s ease-in-out forwards; }
+.fetch.pull:not(.done) .head { animation: dog-lean .32s ease-in-out infinite alternate; }
+.fetch.pull:not(.done) .leg.near.hind, .fetch.pull:not(.done) .leg.far.front { animation: dog-step2 .3s ease-in-out infinite alternate-reverse; }
+.fetch.pull:not(.done) .leg.far.hind, .fetch.pull:not(.done) .leg.near.front { animation: dog-step2 .3s ease-in-out infinite alternate; }
+/* 4) 말풍선과 꼬리 */
+.fetch.done .fetch-card { left: var(--c-final); animation: card-float 3.2s ease-in-out infinite; }
+.fetch.done .fetch-dog { left: var(--d1); animation: none; }
+.fetch.done .tail { animation: dog-wag .45s ease-in-out infinite alternate; }
+.fetch.done .head { animation: dog-nod .7s ease-out; }
+.fetch.done .fetch-bubble { animation: bubble-pop .5s cubic-bezier(.3,1.5,.5,1) forwards; }
+@keyframes dog-run { from { left: -250px; } to { left: var(--d0); } }
+@keyframes dog-pull { 0% { left: var(--d0); } 22% { left: calc(var(--d0) + (var(--d1) - var(--d0)) * .34); } 34% { left: calc(var(--d0) + (var(--d1) - var(--d0)) * .27); } 58% { left: calc(var(--d0) + (var(--d1) - var(--d0)) * .66); } 70% { left: calc(var(--d0) + (var(--d1) - var(--d0)) * .6); } 100% { left: var(--d1); } }
+@keyframes card-pull { 0% { left: var(--c-start); } 22% { left: calc(var(--c-start) + (var(--c-final) - var(--c-start)) * .34); } 34% { left: calc(var(--c-start) + (var(--c-final) - var(--c-start)) * .27); } 58% { left: calc(var(--c-start) + (var(--c-final) - var(--c-start)) * .66); } 70% { left: calc(var(--c-start) + (var(--c-final) - var(--c-start)) * .6); } 100% { left: var(--c-final); } }
 @keyframes dog-bob { from { transform: translateY(0); } to { transform: translateY(-4px); } }
 @keyframes dog-step { from { transform: rotate(-30deg); } to { transform: rotate(30deg); } }
+@keyframes dog-step2 { from { transform: rotate(-16deg); } to { transform: rotate(16deg); } }
+@keyframes dog-lean { from { transform: rotate(-2deg); } to { transform: rotate(-8deg); } }
 @keyframes dog-wag { from { transform: rotate(-16deg); } to { transform: rotate(14deg); } }
 @keyframes dog-nod { 0% { transform: rotate(0); } 30% { transform: rotate(9deg); } 100% { transform: rotate(0); } }
 @keyframes bubble-pop { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: scale(1); } }
 @keyframes card-drop { 0% { opacity: 0; transform: translate(-120px, 26px) scale(.3) rotate(-14deg); } 55% { opacity: 1; transform: translate(0, -34px) scale(1.04) rotate(2deg); } 80% { transform: translate(0, 0) scale(.985); } 100% { opacity: 1; transform: none; } }
 @keyframes card-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
 @media (max-width: 820px) {
-  .fetch-stage { height: 452px; }
+  .fetch-stage { --d0: 4%; --d1: 4%; height: 452px; }
   .fetch-dog { width: 170px; bottom: 18px; }
   .fetch-bubble { left: 178px; bottom: 74px; }
   .fetch-bubble::after { left: -5px; bottom: 9px; border: 5px solid transparent; border-right-color: var(--ink); border-left: 0; }
-  .fetch-card { left: 10px; right: 10px; top: 12px; bottom: auto; width: auto; flex-direction: column; align-items: stretch; gap: 10px; }
+  .fetch-card { left: 10px; right: 10px; top: 12px; bottom: auto; width: auto; flex-direction: column; align-items: stretch; gap: 10px; padding: 12px; }
+  .fetch.arrived .fetch-card, .fetch.pull .fetch-card, .fetch.done .fetch-card { left: 10px; }
+  .fetch.pull .fetch-card { animation: none; }
+  .fetch.pull .fetch-dog { animation: none; left: 4%; }
   .fc-thumb { width: 100%; }
   .fc-body { gap: 3px; }
-  .fetch-card { animation-name: none; }
-  .fetch.arrived .fetch-card { animation: card-drop-m .8s cubic-bezier(.3,1.2,.5,1) both; }
+  .fetch.arrived .fetch-card { animation-name: card-drop-m; }
   .fetch-stage::after { bottom: 20px; }
 }
 @keyframes card-drop-m { 0% { opacity: 0; transform: translateY(150px) scale(.4) rotate(-8deg); } 60% { opacity: 1; transform: translateY(-8px) scale(1.02); } 100% { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) {
   .fetch *, .fetch { animation: none !important; transition: none !important; }
-  .js .fetch .fetch-dog, .js .fetch:not(.run) .fetch-dog { left: 4%; }
-  .js .fetch .fetch-card { opacity: 1; pointer-events: auto; }
+  .js .fetch .fetch-dog, .js .fetch:not(.run) .fetch-dog { left: var(--d1); }
+  .js .fetch .fetch-card { opacity: 1; pointer-events: auto; left: var(--c-final); }
   .fetch .mouth-card { opacity: 0; }
   .fetch .fetch-bubble { opacity: 1; }
 }
-.fc-note { margin-top: 2px; font-size: .92rem; font-weight: 600; color: var(--ink); }
