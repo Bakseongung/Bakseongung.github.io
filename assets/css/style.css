@@ -486,3 +486,9 @@ html.demo-lock { overflow: hidden; }
   .fetch-snow { display: none; }
 }
 .proj-intro { margin: 4px 0 14px; padding: 12px 14px; border-left: 3px solid var(--ink); background: var(--code-bg); border-radius: 0 8px 8px 0; line-height: 1.75; }
+.sk-head { display: flex; align-items: center; gap: 10px; }
+.sk-toggle { display: inline-flex; align-items: center; gap: 4px; padding: 2px 9px 2px 7px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--muted); font: 600 .74rem/1.6 inherit; cursor: pointer; }
+.sk-toggle:hover { color: var(--ink); border-color: var(--ink); }
+.sk-toggle svg { transition: transform .2s; }
+.sk-toggle[aria-expanded="false"] svg { transform: rotate(-90deg); }
+.skillmap.is-collapsed { display: none; }
