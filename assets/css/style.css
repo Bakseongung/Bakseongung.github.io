@@ -485,3 +485,4 @@ html.demo-lock { overflow: hidden; }
   .fetch .mouth-card { opacity: 0; }
   .fetch .fetch-bubble { opacity: 1; }
 }
+.fc-note { margin-top: 2px; font-size: .92rem; font-weight: 600; color: var(--ink); }
