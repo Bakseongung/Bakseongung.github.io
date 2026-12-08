@@ -10,17 +10,18 @@
     f.style.cssText = 'left:' + (Math.random() * 100).toFixed(1) + '%;width:' + s.toFixed(1) + 'px;height:' + s.toFixed(1) + 'px;animation-duration:' + (6 + Math.random() * 6).toFixed(1) + 's;animation-delay:-' + (Math.random() * 10).toFixed(1) + 's;--sx:' + (Math.random() * 30 - 10).toFixed(0) + 'px';
     snow.appendChild(f);
   }
-  function reset() { timer.forEach(clearTimeout); timer = []; root.classList.remove('run', 'arrived', 'done'); }
+  function reset() { timer.forEach(clearTimeout); timer = []; root.classList.remove('run', 'arrived', 'pull', 'done'); }
   function play() {
     if (still) return;
     reset(); void root.offsetWidth; root.classList.add('run');
     timer = [
-      setTimeout(() => root.classList.add('arrived'), 700),
-      setTimeout(() => root.classList.add('done'), 1700)
+      setTimeout(() => root.classList.add('arrived'), 2250),
+      setTimeout(() => root.classList.add('pull'), 3500),
+      setTimeout(() => root.classList.add('done'), 4300)
     ];
   }
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(es => es.forEach(e => { e.isIntersecting ? play() : reset(); }), { threshold: 0.4 }).observe(root);
-  } else { root.classList.add('run', 'arrived', 'done'); }
+  } else { root.classList.add('run', 'arrived', 'pull', 'done'); }
   root.querySelector('.fetch-replay').addEventListener('click', play);
 })();
